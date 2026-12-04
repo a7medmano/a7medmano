@@ -15,7 +15,7 @@ I build single-page applications with Angular and TypeScript: typed components a
 
 <br/>
 
-[**Portfolio**](https://ahmed-preview-9l2qagy2.surge.sh/) &nbsp;&nbsp;|&nbsp;&nbsp; [**LinkedIn**](https://www.linkedin.com/in/ahmed-ali74) &nbsp;&nbsp;|&nbsp;&nbsp; [**Email**](mailto:ahmedmanomano134@gmail.com)
+[**Portfolio**](https://ahmed-ali-delta.vercel.app/) &nbsp;&nbsp;|&nbsp;&nbsp; [**LinkedIn**](https://www.linkedin.com/in/ahmed-ali74) &nbsp;&nbsp;|&nbsp;&nbsp; [**Email**](mailto:ahmedmanomano134@gmail.com)
 
 ---
 
