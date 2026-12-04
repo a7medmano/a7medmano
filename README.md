@@ -1,5 +1,5 @@
 <h1 align="center">Ahmed Ali</h1>
-<h3 align="center">Full Stack Developer &nbsp;·&nbsp; Angular &amp; .NET</h3>
+<h3 align="center">Angular Frontend Developer &nbsp;·&nbsp; TypeScript · RxJS</h3>
 
 <br/>
 
@@ -7,7 +7,7 @@
 
 I build single-page applications with Angular and TypeScript: typed components and services, routing, forms, and interfaces that hold up from phone to desktop. I'm based in Cairo and I'm working through C# and .NET on the side.
 
-- 9 projects live right now: four Angular apps and five front-end builds in vanilla JavaScript and HTML
+- Six Angular apps live right now, plus front-end builds in vanilla JavaScript and HTML
 - Angular, TypeScript, RxJS, routing, forms and the Angular HTTP client for REST APIs
 - HTML5, CSS3, Sass, Bootstrap and Tailwind CSS, mobile-first
 - Currently learning C#, .NET, Entity Framework Core and SQL Server
@@ -33,6 +33,7 @@ I build single-page applications with Angular and TypeScript: typed components a
 
 ## Selected Projects
 
+- **[Portfolio](https://ahmed-ali-delta.vercel.app)** (Angular): my personal site, one page in English and Arabic with a light and dark theme, built with Angular 22 and signals ([code](https://github.com/a7medmano/portfolio))
 - **[NovaDash](https://novadash-ahmed.vercel.app)** (Angular): analytics dashboard with users, revenue and ratings, charts and a top-regions breakdown
 - **[LuxuryStay](https://luxurystay-ahmed.vercel.app)** (Angular): hotel booking with real listings from OpenStreetMap, search, room pick and a booking that stays in the browser
 - **[TaskPro](https://taskpro-ahmed.vercel.app)** (Angular): task board with To Do and In Progress columns, filled from a REST API
