@@ -12,7 +12,6 @@ I build single-page applications with Angular and TypeScript: typed components a
 - HTML5, CSS3, Sass, Bootstrap and Tailwind CSS, mobile-first
 - Currently learning C#, .NET, Entity Framework Core and SQL Server
 - BSc Business Information Systems at Taiba Higher Institute, Cairo, expected 2027
-- Open to junior frontend and Angular roles in Cairo or remote
 
 <br/>
 
