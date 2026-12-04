@@ -5,12 +5,12 @@
 
 <img align="right" src="https://github.com/a7medmano.png" width="22%" alt="Ahmed Ali"/>
 
-I build single-page applications with Angular and TypeScript: typed components and services, routing, forms, and interfaces that hold up from phone to desktop. I'm based in Cairo and I'm working through C# and .NET on the side.
+I build single-page applications with Angular and TypeScript: typed components and services, routing, forms, and interfaces that hold up from phone to desktop. I'm based in Cairo.
 
 - Six Angular apps live right now, plus front-end builds in vanilla JavaScript and HTML
 - Angular, TypeScript, RxJS, routing, forms and the Angular HTTP client for REST APIs
 - HTML5, CSS3, Sass, Bootstrap and Tailwind CSS, mobile-first
-- Currently learning C#, .NET, Entity Framework Core and SQL Server
+- Currently going deeper into Angular: signals, typed services and testing
 - BSc Business Information Systems at Taiba Higher Institute, Cairo, expected 2027
 
 <br/>
@@ -27,7 +27,7 @@ I build single-page applications with Angular and TypeScript: typed components a
 
 **APIs and data**: REST APIs with typed data, explicit loading and error states
 
-**Learning now**: C#, .NET, Entity Framework Core, LINQ, SQL Server
+**Learning now**: Angular signals, TypeScript generics, RxJS operators and testing
 
 ---
 
