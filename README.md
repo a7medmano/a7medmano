@@ -1,5 +1,5 @@
 <h1 align="center">Ahmed Ali</h1>
-<h3 align="center">Frontend Developer &nbsp;·&nbsp; Angular / TypeScript</h3>
+<h3 align="center">Full Stack Developer &nbsp;·&nbsp; Angular &amp; .NET</h3>
 
 <br/>
 
