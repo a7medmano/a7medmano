@@ -34,11 +34,11 @@ I build single-page applications with Angular and TypeScript: typed components a
 ## Selected Projects
 
 - **[Portfolio](https://ahmed-ali-delta.vercel.app)** (Angular): my personal site, one page in English and Arabic with a light and dark theme, built with Angular 22 and signals ([code](https://github.com/a7medmano/portfolio))
-- **[NovaDash](https://novadash-ahmed.vercel.app)** (Angular): analytics dashboard with users, revenue and ratings, charts and a top-regions breakdown
-- **[LuxuryStay](https://luxurystay-ahmed.vercel.app)** (Angular): hotel booking with real listings from OpenStreetMap, search, room pick and a booking that stays in the browser
-- **[TaskPro](https://taskpro-ahmed.vercel.app)** (Angular): task board with To Do and In Progress columns, filled from a REST API
-- **[DreamHome](https://dreamhome-ahmed.vercel.app)** (Angular): real estate listings with buy or rent search and property pages showing beds, baths and area
-- **[FreshCart](https://freshcart-ahmed.vercel.app)** (Angular, RxJS, REST API): e-commerce app with login and registration, product browsing, and a cart with quantity update and clear
+- **[NovaDash](https://novadash-ng.vercel.app)** (Angular): analytics dashboard with users, revenue and ratings, charts and a top-regions breakdown
+- **[LuxuryStay](https://luxurystay-ng.vercel.app)** (Angular): hotel booking with real listings from OpenStreetMap, search, room pick and a booking that stays in the browser
+- **[TaskPro](https://taskpro-ng.vercel.app)** (Angular): task board with To Do and In Progress columns, filled from a REST API
+- **[DreamHome](https://dreamhome-ng.vercel.app)** (Angular): real estate listings with buy or rent search and property pages showing beds, baths and area
+- **[FreshCart](https://freshcart-ng.vercel.app)** (Angular, RxJS, REST API): e-commerce app with login and registration, product browsing, and a cart with quantity update and clear
 - **[GameVerse](https://a7medmano.github.io/GameVerse/)** (JavaScript): game discovery and reviews, OOP architecture with live API data ([code](https://github.com/a7medmano/GameVerse))
 - **[WeatherApp](https://a7medmano.github.io/Weather-APP/)** (JavaScript, CSS): weather search on the OpenWeather API, with a clear message when a request fails ([code](https://github.com/a7medmano/Weather-APP))
 - **[Mealify](https://a7medmano.github.io/Mealify-Website/)** (HTML, CSS): restaurant landing page with chefs, a gallery and a table booking section ([code](https://github.com/a7medmano/Mealify-Website))
